@@ -1,0 +1,208 @@
+*{
+
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    
+}
+
+
+img {
+
+display: block;
+max-width: 100%;
+
+}
+
+body {
+
+    height: 2380px ;
+    width: 100% ;
+
+}
+
+header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 145px;
+    width: 100%;
+    background-color: #2C3947;
+    padding: 20px;
+
+
+
+
+}
+
+h1 {
+
+    color: #C2A56D;
+
+
+}
+
+.nome1 {
+
+    height: 140px;
+    width: 410px;
+
+}
+
+#nome{
+
+    font-size: 64px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+nav {
+
+    display: flex;
+    
+    gap: 40px;
+ 
+}
+
+.nav-sidebar {
+
+    font-size: 50px;
+    color: #FFFFFF;
+
+
+}
+
+main {
+
+    display: flex;
+    flex-direction: column;
+    background-color: #F5F5F5;
+    gap: 40px;
+    padding: 100px 0 100px 0;
+
+
+}
+
+.conteiner-main{
+
+    height: 304px;
+    width: 470px;
+
+}
+
+
+
+.hero {
+
+    display: grid;
+
+
+
+}
+    
+#foto1 {
+
+    height: 354px;
+    width: 450px;
+
+
+} 
+    
+#foto2 {
+
+    height: 491px;
+    width: 641px;
+
+}
+    
+    
+.carrossel {
+
+    height: 440px;
+    width: 100%;
+
+}
+
+.carrossel-imagem {
+
+    height: 440px;
+    width: 100%;
+    object-fit: cover
+
+
+}
+
+  
+    
+.produtos {
+
+    display: flex;
+    justify-content: center;
+    border: none;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+}
+    
+.produto-layout {
+
+    height: 250px;
+    width: 33%;
+
+
+}
+
+    
+.banner {
+
+    height: 440px;
+    width: 100%;
+
+}
+
+
+footer {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 320px;
+    width: 100%;
+    background-color: #2C3947;
+    padding: 20px;
+
+
+
+}
+
+.conteiner-footer {
+
+    height: 100%;
+    width: 800px;
+
+}
+
+#font-footer {
+
+    font-size: 90px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+#font-main {
+
+    font-size: 90px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.whatsapp-logo {
+
+    height: 145px ;
+    width: 145px;
+    border-radius: 50%;
+
+
+}
